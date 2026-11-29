@@ -1,0 +1,21 @@
+# Data processing
+pandas
+numpy
+openpyxl
+xlsxwriter
+
+# Text processing and similarity
+scikit-learn
+nltk
+rapidfuzz
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Scientific computing
+scipy
+
+# Excel and reporting
+xlsxwriter
