@@ -88,45 +88,12 @@ Records were excluded when they:
 
 The final inclusion or exclusion decision was determined through human assessment rather than relying solely on automated screening.
 
-## 5. Repository Structure
 
-```text
-PHA-Systematic-Literature-Review/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── Coding_1/
-│   ├── Scripts/
-│   │   └── Coding_1.py
-│   └── Outputs/
-│       └── Coding_1_Output.xlsx
-│
-├── Coding_2/
-│   ├── Scripts/
-│   │   └── Coding_2.py
-│   └── Outputs/
-│       └── Coding_2_Output.xlsx
-│
-└── Coding_3/
-    ├── Scripts/
-    │   └── Coding_3.py
-    │
-    ├── Final_Analysis/
-    │   ├── Final_Included_Papers.xlsx
-    │   └── Literature_Analysis.xlsx
-    │
-    └── PRISMA_2020/
-        ├── PRISMA_2020.xlsx
-        └── PRISMA_Flow_Diagram.png
-```
-
-## 6. Computational Workflow: Coding 1–3
+## 5. Computational Workflow: Coding 1–3
 
 The systematic review workflow consists of three main computational stages.
 
-### 6.1 Coding 1 — Initial Data Processing
+### 5.1 Coding 1 — Initial Data Processing
 
 Coding 1 processes the original Scopus CSV exports obtained from search sets S1, S2, and S3.
 
@@ -140,7 +107,7 @@ The main operations include:
 
 **Output:** A structured dataset containing the processed literature records.
 
-### 6.2 Coding 2 — Automated and Human Screening
+### 5.2 Coding 2 — Automated and Human Screening
 
 Coding 2 performs automated screening based on the intersection of the three search sets, followed by human screening.
 
@@ -160,7 +127,7 @@ Both research articles and review articles are assessed according to their relev
 
 **Output:** A screened dataset containing automated screening results, human decisions, exclusion information, and reviewer notes.
 
-### 6.3 Coding 3 — Final Analysis and PRISMA 2020
+### 5.3 Coding 3 — Final Analysis and PRISMA 2020
 
 Coding 3 performs the final analysis using the human-screened literature dataset.
 
@@ -182,7 +149,7 @@ The final PRISMA 2020 documentation is maintained as part of Coding 3, including
 
 **Output:** Final included papers, literature analysis, research-question summaries, and PRISMA 2020 documentation.
 
-## 7. Software and Computational Environment
+## 6. Software and Computational Environment
 
 The computational workflow was developed using Python.
 
@@ -194,7 +161,7 @@ The computational workflow was developed using Python.
 
 The required Python packages are documented in `requirements.txt`. Package versions should be recorded to support reproducibility.
 
-## 8. How to Run the Workflow
+## 7. How to Run the Workflow
 
 Clone or download this repository and install the required dependencies.
 
@@ -226,7 +193,7 @@ Ensure that the required input files are available at the paths specified in eac
 
 Human screening decisions must be completed and validated before proceeding to the final analysis.
 
-## 9. Reproducibility and Data Availability
+## 8. Reproducibility and Data Availability
 
 This repository is intended to support transparency, methodological reproducibility, and traceability throughout the systematic literature review process.
 
@@ -236,7 +203,7 @@ The original Scopus exports are not automatically redistributed through this rep
 
 Users reproducing the workflow should obtain bibliographic records through their own authorized access to Scopus and apply the documented search strategies.
 
-## 10. Repository Completion Checklist
+## 9. Repository Completion Checklist
 
 - [ ] Complete the research background and objectives.
 - [ ] Finalize and document all research questions.
@@ -255,7 +222,7 @@ Users reproducing the workflow should obtain bibliographic records through their
 - [ ] Review data-sharing permissions and licensing.
 - [ ] Remove temporary files and sensitive information before publication.
 
-## 11. License
+## 10. License
 
 [Insert the selected repository license after confirming the rights and permissions of all project contributors and the materials included in the repository.]
 
